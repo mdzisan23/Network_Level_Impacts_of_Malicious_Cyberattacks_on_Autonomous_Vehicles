@@ -1,0 +1,7 @@
+# Python dependencies for post-processing and plotting
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+
+# SUMO must be installed separately and available on PATH.
+# The Python module `traci` is provided by SUMO.
